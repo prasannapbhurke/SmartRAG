@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Environment & Secrets
+.env
+
+# Runtime Vector DB & Extracted Media
+data/chroma_db/
+data/extracted_images/
+data/sample_architecture_diagram.png
+data/system_spec.txt
+
+# Local Sample / Reference PDFs
+Unit 2 (1).pdf
+RealTime_Smart_Classroom_Monitoring_System_Project_Report.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
